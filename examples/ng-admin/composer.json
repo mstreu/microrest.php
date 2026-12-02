@@ -18,7 +18,7 @@
         "marmelab/microrest": "~1.0@dev",
         "silex/silex": "~1.0@dev",
         "silex/web-profiler": "~1.0",
-        "symfony/config": "~2.6",
+        "symfony/config": "~5.4",
         "symfony/debug": "~2.6",
         "symfony/monolog-bridge": "~2.6",
         "symfony/twig-bridge": "~2.6"
